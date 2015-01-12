@@ -12,6 +12,7 @@
 
 
 ###[참고 자료 ]
+* [SensorLess BLDC 모터를 구동해보자 !!](http://www.ntrexgo.com/archives/9813)
 * [Open-BLDC](http://open-bldc.org/wiki/Open-BLDC)
 * [Nanotec stepper and bldc motor animation](http://en.nanotec.com/support/tutorials/stepper-motor-and-bldc-motors-animation/)
 * [How Electric Motor Work](http://www.stefanv.com/rcstuff/qf200212.html)
