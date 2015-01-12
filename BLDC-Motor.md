@@ -1,5 +1,8 @@
 ##BLDC MOTOR 란?
 
+## ECS(Electronic Speed Control)
+* [ESC 위키 ](http://en.wikipedia.org/wiki/Electronic_speed_control)
+
 ##BLDC 모터의 종류
 * delta 결선
 * star 결선 
@@ -8,5 +11,6 @@
 
 
 ###[참고 자료 ]
+* [Open-BLDC](http://open-bldc.org/wiki/Open-BLDC)
 * [Nanotec stepper and bldc motor animation](http://en.nanotec.com/support/tutorials/stepper-motor-and-bldc-motors-animation/)
 * [How Electric Motor Work](http://www.stefanv.com/rcstuff/qf200212.html)
