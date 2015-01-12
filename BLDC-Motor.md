@@ -1,4 +1,5 @@
 ##BLDC MOTOR 란?
+* [BLDC 위키](http://en.wikipedia.org/wiki/Brushless_DC_electric_motor)
 
 ## ECS(Electronic Speed Control)
 * [ESC 위키 ](http://en.wikipedia.org/wiki/Electronic_speed_control)
