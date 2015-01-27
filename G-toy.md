@@ -6,10 +6,11 @@
 visio file [기구개념도 ](https://www.dropbox.com/s/r8ogma5biqeahrc/G-toy%20%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4%20%EA%B0%9C%EB%85%90%EB%8F%84.vsdx?dl=0)
 
 ### part list 
-  motor 
-  캐터 필러 
-  배터리 홀더 
-  배터리 
-  범퍼 센서 
+  * motor 
+  * 캐터 필러 
+  * 배터리 홀더 
+  * 배터리 
+  * 범퍼 센서 
+  * cliff 센서 
   
   
