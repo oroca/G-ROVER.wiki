@@ -13,4 +13,6 @@ visio file [기구개념도 ](https://www.dropbox.com/s/r8ogma5biqeahrc/G-toy%20
   * 범퍼 센서 
   * cliff 센서 
   
+# 참고 자료 
+ * [[파트 리스트 정리]]
   
