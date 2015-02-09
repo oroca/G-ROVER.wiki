@@ -20,3 +20,7 @@
 * ROS
 * farmware
 * android
+
+##참고 자료 
+*[oculus prime 홈페이지](http://www.xaxxon.com/)
+*[oculus prime arduino compatible robot Microcontroller board](http://www.xaxxon.com/xaxxon/malg)
