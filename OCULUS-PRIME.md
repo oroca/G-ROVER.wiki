@@ -18,7 +18,7 @@
 ![H/W block](https://dl.dropbox.com/s/k2i0pve38hj5hr3/Oculus%20Prime%20H_W%20block.jpg?dl=0)
 ##3.소프트웨어 블록도 
 * ROS
-* farmware
+* firmware
 * android
 
 ##참고 자료 
