@@ -4,7 +4,7 @@ G-ROVER
 * [[부품|파트-리스트-정리]]
 
 G-ROVER Toy
-* [[G-Rover Toy소개|G-toy]]
+* [[G-Rover Toy 소개|G-toy]]
 
 기술적 요소
 * [[BLDC 모터|BLDC-Motor]]
@@ -16,5 +16,5 @@ G-ROVER Toy
 
 참고 자료
 
-* [[링크모음|참고-자료-링크-모음]]
+* [[링크 모음|참고-자료-링크-모음]]
 * [마크 다운 문법 가이드 (by Song Young-Jin)](http://scriptogr.am/myevan/post/markdown-syntax-guide-for-scriptogram) 
