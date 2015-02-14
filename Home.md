@@ -6,7 +6,7 @@ G-ROVER
 * [[부품|파트-리스트-정리]]
 
 G-ROVER Toy
-* [[G-Rover Toy소개|G-toy]]
+* [[G-Rover Toy 소개|G-toy]]
 
 기술적 요소
 * [[BLDC 모터|BLDC-Motor]]
