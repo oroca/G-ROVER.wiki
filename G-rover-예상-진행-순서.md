@@ -29,6 +29,10 @@ G-rover의 기구 및 H/W 부분이 완성되기 전에 미리 진행 해볼수 
 
 ## Software
 ROS 쪽은 기구및 하드웨어가 없어도 미리 진행가능한부분은 스터디가 이루어졌으면 합니다. 
-[ 로봇 운영체제 강좌: Kobuki의 시뮬레이션 (RViz)|(http://cafe.naver.com/openrt/6211)
+[로봇 운영체제 강좌: Kobuki의 시뮬레이션 (RViz)](http://cafe.naver.com/openrt/6211)
+위와 같이 Simulatuon base로 로봇 제어시 필요한 사항( tf 및 navigation 패키지)들을 가상환경에서 
+스터디를 해볼수 있을것 같습니다. 
 
 * ROS 
+[ROS tutorials](http://wiki.ros.org/ROS/Tutorials) 토터리얼 페이지를 한번씩 따라 해보는것도 좋을것 같습니다. 
+linux 를 상용하셔도 좋지만 토터리얼까지는 일반 데스크탑에서 버추얼 박스 로 진행해도 상관이 없습니다. 
