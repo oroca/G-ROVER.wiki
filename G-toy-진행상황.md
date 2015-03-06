@@ -20,6 +20,8 @@
 |Timing Pulley  | 62T       |4 ea|주행용 바퀴 | [링크](http://www.makeblock.cc/timing-pulley-62t-blue-4-pack/)|
 |Shaft Colla    | 4mm       |2ea |보조 바퀴 스페이서|[링크](http://www.makeblock.cc/shaft-collar-4mm-10-pack/)|
 |track |40pack | 1set | 주행용 트랙| [링크](http://www.makeblock.cc/track-with-track-axle-40-pack/)|
+|Flange Bearing| 4X8X3mm| 4ea| 보조 바퀴용| [링크](http://www.makeblock.cc/flange-bearing-4x8x3mm-10-pack/)|
+|beam | 8024-096| 2ea | 상부 지지용|[링크](http://www.makeblock.cc/beam0824-096-gold-4-pack/)|
 
 ## 보드 진행상황 
 * 엔코더 보드 
