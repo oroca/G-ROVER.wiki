@@ -14,10 +14,11 @@
 
 | 이름          |규격       |수량|비고|링크|
 |---------------|----------|---|-----------------|---|
-| DC motor      |6V/325RPM |2ea|                 |[링크](http://www.makeblock.cc/dc-motor-25-6v-650rpm/)   |
-|Threaded Shaft |4x39mm    |2ea| 보조바퀴 고정축  | [링크](http://www.makeblock.cc/threaded-shaft-4x39mm-4-pack/) |
-|Shaft Connector|4mm       |2ea|풀리 모터 연결부  |[링크](http://www.makeblock.cc/shaft-connector-4mm-pair/)|
-
+| DC motor      |6V/325RPM |2 ea|                 |[링크](http://www.makeblock.cc/dc-motor-25-6v-650rpm/)   |
+|Threaded Shaft |4x39mm    |2 ea| 보조바퀴 고정축  | [링크](http://www.makeblock.cc/threaded-shaft-4x39mm-4-pack/) |
+|Shaft Connector| 4mm       |2 ea|풀리 모터 연결부  |[링크](http://www.makeblock.cc/shaft-connector-4mm-pair/)|
+|Timing Pulley  | 62T       |4 ea|주행용 바퀴 | [링크](http://www.makeblock.cc/timing-pulley-62t-blue-4-pack/)|
+|Shaft Colla    | 4mm       |2ea |보조 바퀴 스페이서|[링크](http://www.makeblock.cc/shaft-collar-4mm-10-pack/)|
 
 ## 보드 진행상황 
 * 엔코더 보드 
