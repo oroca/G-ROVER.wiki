@@ -29,6 +29,10 @@
 |bumper sensor|마이크로 스위치 XV-154-1C25|4EA?|범퍼 센서(옵션)|[링크](http://www.devicemart.co.kr/1153045)
 ||||||
 |xtion||1ea?|(옵션)||
+|LRF|urg-04lx-ug01|1ea?|(옵션)||
+|LRF|RPLIDAR|1ea?|(옵션)||
+
+
 
 ## 보드 진행상황 
 * 엔코더 보드 
