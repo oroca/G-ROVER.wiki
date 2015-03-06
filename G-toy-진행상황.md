@@ -25,7 +25,10 @@
 ||||||
 |battery case| AA 6ea | 1ea| 배터리 홀더| [링크](http://www.devicemart.co.kr/3899)|
 ||||||
-|cliff sensor| GP2Y0A51SK0F| 4ea?| 바닥 감지 센서|[링크](http://www.digikey.kr/product-detail/ko/GP2Y0A51SK0F/425-2854-ND/4103863?WT.srch=1&WT.medium=cpc&WT.mc_id=IQ64172117-VQ2-g-VQ6-44180362851-VQ15-1t1-VQ16-c)|
+|cliff sensor| GP2Y0A51SK0F| 4ea?| 바닥 감지 센서(옵션)|[링크](http://www.digikey.kr/product-detail/ko/GP2Y0A51SK0F/425-2854-ND/4103863?WT.srch=1&WT.medium=cpc&WT.mc_id=IQ64172117-VQ2-g-VQ6-44180362851-VQ15-1t1-VQ16-c)|
+|bumper sensor|마이크로 스위치 XV-154-1C25|4EA?|범퍼 센서(옵션)|[링크](http://www.devicemart.co.kr/1153045)
+||||||
+|xtion||1ea?|(옵션)||
 
 ## 보드 진행상황 
 * 엔코더 보드 
