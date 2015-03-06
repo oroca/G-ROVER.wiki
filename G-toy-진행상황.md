@@ -22,7 +22,8 @@
 |track |40pack | 1set | 주행용 트랙| [링크](http://www.makeblock.cc/track-with-track-axle-40-pack/)|
 |Flange Bearing| 4X8X3mm| 4ea| 보조 바퀴용| [링크](http://www.makeblock.cc/flange-bearing-4x8x3mm-10-pack/)|
 |beam | 8024-096| 2ea | 상부 지지용|[링크](http://www.makeblock.cc/beam0824-096-gold-4-pack/)|
-
+||||||
+|battery case| AA 6ea | 1ea| 배터리 홀더| [링크](http://www.devicemart.co.kr/3899)|
 ## 보드 진행상황 
 * 엔코더 보드 
 * 모터 컨트롤 보드 
