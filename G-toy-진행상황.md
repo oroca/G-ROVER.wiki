@@ -41,7 +41,7 @@
 
 ## 보드 진행상황 
 * [[엔코더]] 보드
-![엔코더 조립 ](https://www.dropbox.com/s/lowmv03fw9741nb/%EC%97%94%EC%BD%94%EB%8D%94%20%EC%A1%B0%EB%A6%BD.JPG?dl=0)
+![엔코더 조립 ](https://dl.dropbox.com/s/lowmv03fw9741nb/%EC%97%94%EC%BD%94%EB%8D%94%20%EC%A1%B0%EB%A6%BD.JPG?dl=0)
    * 가조립 완료 
  
 * 모터 컨트롤 보드 
