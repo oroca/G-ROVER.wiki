@@ -2,7 +2,9 @@
 * G toy 저가형 자율주행 플렛폼을 추구 합니다. 
 
 ## 기구 진행 상황 
-간단한 레이저 절곡과 [makeblock ](http://www.makeblock.cc/)의 기성품으로 그리고 3D 프린터를 이용한 기구를 구성하고 있습니다. 
+간단한 레이저 절곡과 [makeblock ](http://www.makeblock.cc/)의 기성품으로 그리고 3D 프린터를 이용한 기구를 구성하고 있습니다. 현재 부품 선정은 90% 정도 진행된상태이고 캐드 도면은 50% 정도 완성 되었습니다. 
+현재 바닥감지 센서, 범퍼 센서, 배터리 케이스 위치 선정하는 중입니다. 
+
 ![g_toy](https://dl.dropbox.com/s/mf7oswdibtyvaqj/g_toy_pic1.JPG?dl=0)
 
 [g_toy 3d pdf](https://dl.dropbox.com/s/26l7peit7zsg4m6/ASM_TESt1_v0_35.PDF?dl=0)
