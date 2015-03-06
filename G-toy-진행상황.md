@@ -3,6 +3,9 @@
 
 ## 기구 진행 상황 
 간단한 레이저 절곡과 [makeblock ](http://www.makeblock.cc/)의 기성품으로 그리고 3D 프린터를 이용한 기구를 구성하고 있습니다. 
+![g_toy](https://dl.dropbox.com/s/mf7oswdibtyvaqj/g_toy_pic1.JPG?dl=0)
+
+[g_toy 3d pdf](https://dl.dropbox.com/s/26l7peit7zsg4m6/ASM_TESt1_v0_35.PDF?dl=0)
 
 * 스펙 
    * size : 165mm X210mm X60mm 
