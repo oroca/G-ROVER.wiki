@@ -19,6 +19,7 @@
 |Shaft Connector| 4mm       |2 ea|풀리 모터 연결부  |[링크](http://www.makeblock.cc/shaft-connector-4mm-pair/)|
 |Timing Pulley  | 62T       |4 ea|주행용 바퀴 | [링크](http://www.makeblock.cc/timing-pulley-62t-blue-4-pack/)|
 |Shaft Colla    | 4mm       |2ea |보조 바퀴 스페이서|[링크](http://www.makeblock.cc/shaft-collar-4mm-10-pack/)|
+|track |40pack | 1set | 주행용 트랙| [링크](http://www.makeblock.cc/track-with-track-axle-40-pack/)|
 
 ## 보드 진행상황 
 * 엔코더 보드 
