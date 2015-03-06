@@ -8,6 +8,7 @@ G-ROVER
 
 G-ROVER Toy
 * [[G-Rover Toy 소개|G-toy]]
+* [[G-toy 진행상황]]
 
 기술적 요소
 * [[BLDC 모터|BLDC-Motor]]
