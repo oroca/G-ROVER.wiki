@@ -8,6 +8,7 @@ G-ROVER
 
 G-ROVER Toy
 * [[G-Rover Toy 소개|G-toy]]
+* [[요구사항|요구사항-정리-0.1]]
 * [[G-toy 진행상황]]
 
 기술적 요소
