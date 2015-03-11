@@ -10,6 +10,10 @@
 * sinus ?
 * sensorless
 
+### BLDC 모터 컨트롤러 관련 오픈소스 페이지 
+* [Open-BLDC](http://open-bldc.org/wiki/Open-BLDC)
+* [Benjamin's robotics](http://vedder.se/2014/01/a-custom-bldc-motor-controller/)
+
 
 ###[참고 자료 ]
 * [SensorLess BLDC 모터를 구동해보자 !!](http://www.ntrexgo.com/archives/9813)
