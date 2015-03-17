@@ -3,8 +3,8 @@
 
 ![g_toy](https://dl.dropbox.com/s/mf7oswdibtyvaqj/g_toy_pic1.JPG?dl=0)
 
-[g_toy 3d pdf](https://dl.dropbox.com/s/26l7peit7zsg4m6/ASM_TESt1_v0_35.PDF?dl=0)
-[g toy 3d ver 0.45](https://www.dropbox.com/s/41kvqv52s9pipwr/ASM_TESt1_v0_45.PDF?dl=0)
+* [g_toy 3d pdf](https://dl.dropbox.com/s/26l7peit7zsg4m6/ASM_TESt1_v0_35.PDF?dl=0)
+* [g toy 3d ver 0.45](https://www.dropbox.com/s/41kvqv52s9pipwr/ASM_TESt1_v0_45.PDF?dl=0)
 
 * 스펙 
    * size : 165mm X210mm X60mm 
