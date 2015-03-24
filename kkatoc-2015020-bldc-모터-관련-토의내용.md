@@ -207,5 +207,12 @@
 
 [오후 8:25] 오늘 박차장님이 풀어놓아주신 정보는 가뭄에 달콤한 우물 한 바가지네요 >.<
 
+![BLDC ANIMATION](https://DL.dropbox.com/s/7lloym8l1ikqtfc/BLDC_ANIMATION.gif?dl=0)
+
+[참고 사이트]( http://en.nanotec.com/support/tutorials/stepper-motor-and-bldc-motors-animation/) 에니메이션에 
+공간 벡터를 같이 그려넣어 봤습니다. 실제 사이트 에니메이션에도 색깔로 표시가 되긴하는데... 직관적이지가 않아서.... 
+
+ 
+
 ** 참고 자료 
 * [데드 타임 관련 ](https://www.dropbox.com/s/rn4qbnq6r3o6fdl/%EC%A0%9C5%EC%9E%A5.%EC%98%88%EC%A0%9C6_pwm.pdf?dl=0) 137페이지 
